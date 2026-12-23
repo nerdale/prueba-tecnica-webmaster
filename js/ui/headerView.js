@@ -17,6 +17,7 @@ export function initHeader() {
 
   function toggleMenu() {
     setMenu(!isOpen());
+    //console.log('toggle', isOpen());
   }
 
   function closeMenu() {
