@@ -237,6 +237,49 @@
 
 /* marcas */
 @media (max-width: 900px) {
-  .brands { grid-template-columns: 1fr; gap: 12px; }
-  .brand { grid-column: auto; }
+    .brands {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .brand {
+        grid-column: auto;
+    }
+}
+
+/* skin analyzer */
+@media (max-width: 900px) {
+    .analyzer-bg {
+        padding-block: 32px;
+    }
+
+    .analyzer {
+        aspect-ratio: auto;
+        overflow: hidden;
+    }
+
+    .analyzer-text {
+        position: static;
+        padding: 28px 20px 0;
+        gap: 14px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .analyzer h2 {
+        font-size: 1.4rem;
+    }
+
+    .analyzer h2 br,
+    .sparkle {
+        display: none;
+    }
+
+    .phones {
+        position: static;
+        width: 112%;
+        height: auto;
+        margin-top: 12px;
+        aspect-ratio: 634 / 312;
+    }
 }
