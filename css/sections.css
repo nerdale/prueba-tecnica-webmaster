@@ -1,0 +1,86 @@
+/* estilos barra de aviso */
+.topbar {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    background: var(--blue);
+    color: #fff;
+    padding: 8px 16px;
+    text-align: center;
+    font-size: 13px;
+}
+
+.topbar button {
+    background: none;
+    border: 0;
+    color: #fff;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* estilos header fijo */
+.header-bar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: #fff;
+    transition: box-shadow .25s;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-height: 70px;
+    flex-wrap: wrap;
+}
+
+.header,
+.header img {
+    transition: all .25s;
+}
+
+.header strong {
+    color: var(--dark);
+    font-size: 14px;
+}
+
+.header nav {
+    margin-left: auto;
+    display: flex;
+    gap: 32px;
+    font-size: 13px;
+    overflow-x: auto;
+}
+
+.header nav a {
+    white-space: nowrap;
+    padding: 8px 0;
+    border-bottom: 3px solid transparent;
+}
+
+.header nav a:hover {
+    color: var(--green);
+}
+
+.header nav a[aria-current] {
+    border-color: var(--green);
+    color: var(--green);
+    font-weight: 600;
+}
+
+.compact {
+    box-shadow: 0 4px 14px #0002;
+}
+
+.compact .header {
+    min-height: 52px;
+}
+
+.compact .header img {
+    width: 124px;
+}
+
+section[id] {
+    scroll-margin-top: 64px;
+}

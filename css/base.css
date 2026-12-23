@@ -1,0 +1,85 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font: 400 15px/1.6 'Open Sans', sans-serif;
+    color: #46534f;
+    background: #fff;
+}
+
+h1,
+h2,
+summary,
+.btn,
+.pill,
+.price b {
+    font-family: Poppins, sans-serif;
+}
+
+h1,
+h2 {
+    color: var(--ink);
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: clamp(1.5rem, 3vw, 1.9rem);
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 2px;
+}
+
+.hero-bg :focus-visible,
+.topbar :focus-visible,
+.analyzer :focus-visible,
+footer :focus-visible {
+    outline-color: #fff;
+}
+
+.wrap {
+    width: min(1200px, 100% - 32px);
+    margin-inline: auto;
+}
+
+.center {
+    text-align: center;
+}
+
+.section {
+    padding-block: 56px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
