@@ -1,0 +1,90 @@
+{
+  "steps": [
+    {
+      "title": "¿Cómo es tu piel?",
+      "help": "Elige la opción que más se parezca a tu piel en un día normal.",
+      "options": [
+        {
+          "value": "Seca",
+          "text": "Se siente tirante",
+          "icon": "droplet"
+        },
+        {
+          "value": "Mixta",
+          "text": "Brillo en la zona T",
+          "icon": "droplets"
+        },
+        {
+          "value": "Grasa",
+          "text": "Brillo en todo el rostro",
+          "icon": "sparkles"
+        },
+        {
+          "value": "Sensible",
+          "text": "Se enrojece con facilidad",
+          "icon": "heart"
+        }
+      ]
+    },
+    {
+      "title": "¿Dónde vas a estar al sol?",
+      "help": "Elige la actividad en la que más vas a usar el protector.",
+      "options": [
+        {
+          "value": "Ciudad",
+          "text": "Trayectos y uso diario",
+          "icon": "building-2"
+        },
+        {
+          "value": "Playa o piscina",
+          "text": "Agua, arena y sudor",
+          "icon": "waves"
+        },
+        {
+          "value": "Deporte",
+          "text": "Correr, pedalear o entrenar",
+          "icon": "bike"
+        },
+        {
+          "value": "Montaña",
+          "text": "Altura, nieve y reflejo del sol",
+          "icon": "mountain"
+        }
+      ]
+    },
+    {
+      "title": "¿Dónde lo vas a aplicar?",
+      "help": "Elige la zona que quieres proteger.",
+      "options": [
+        {
+          "value": "Rostro",
+          "text": "Textura liviana para el día a día",
+          "icon": "scan-face"
+        },
+        {
+          "value": "Cuerpo",
+          "text": "Formatos grandes y en spray",
+          "icon": "person-standing"
+        },
+        {
+          "value": "Rostro y cuerpo",
+          "text": "Un solo producto para todo",
+          "icon": "shield-check"
+        }
+      ]
+    }
+  ],
+  "uses": {
+    "Ciudad": "Uso en la ciudad",
+    "Playa o piscina": "Uso en playa o piscina",
+    "Deporte": "Uso deportivo",
+    "Montaña": "Uso en montaña"
+  },
+  "faceBySkin": {
+    "Seca": "eucerin",
+    "Mixta": "dermaluz",
+    "Grasa": "eucerin-oil",
+    "Sensible": "uriage"
+  },
+  "bodyProduct": "banana"
+}

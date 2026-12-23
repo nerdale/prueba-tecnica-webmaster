@@ -1,0 +1,124 @@
+{
+  "filters": {
+    "todos": "Todos",
+    "rostro": "Rostro",
+    "cuerpo": "Cuerpo",
+    "ninos": "Niños",
+    "deportistas": "Deportistas"
+  },
+  "products": [
+    {
+      "id": "nivea",
+      "brand": "Nivea",
+      "name": "Protector Solar Facial UV Stick 15g",
+      "img": "nivea-uv-stick",
+      "price": 9990,
+      "old": 14990,
+      "off": 33,
+      "stock": false,
+      "cats": [
+        "rostro"
+      ]
+    },
+    {
+      "id": "banana",
+      "brand": "Banana Boat",
+      "name": "Pack Protector Solar en Spray Aqua Sport + Aqua Kids",
+      "img": "banana-boat-pack",
+      "price": 15990,
+      "stock": true,
+      "cats": [
+        "deportistas"
+      ]
+    },
+    {
+      "id": "isdin",
+      "brand": "Isdin",
+      "name": "Post Solar After Sun Spray",
+      "img": "isdin-after-sun",
+      "price": 10990,
+      "old": 15890,
+      "off": 30,
+      "stock": true,
+      "cats": [
+        "cuerpo"
+      ]
+    },
+    {
+      "id": "eucerin",
+      "brand": "Eucerin",
+      "name": "Protector Solar Pigment Control FPS 50+ 50ml",
+      "img": "eucerin-pigment-control",
+      "price": 17283,
+      "old": 24690,
+      "off": 30,
+      "stock": true,
+      "cats": [
+        "rostro"
+      ]
+    },
+    {
+      "id": "eucerin-oil",
+      "brand": "Eucerin",
+      "name": "Protector Solar Facial Gel Crema Oil Control FPS 50+ 50ml",
+      "img": "eucerin-oil",
+      "price": 14990,
+      "old": 21990,
+      "off": 31,
+      "stock": true,
+      "cats": [
+        "rostro"
+      ]
+    },
+    {
+      "id": "uriage",
+      "brand": "Uriage",
+      "name": "Protector Solar Facial Aqua Fluid Ultra-Mate FPS50+ Bariésun 50ml",
+      "img": "uriage-fluid",
+      "price": 25990,
+      "stock": true,
+      "cats": [
+        "rostro"
+      ]
+    },
+    {
+      "id": "laroche",
+      "brand": "La Roche-Posay",
+      "name": "Protector Solar Niños Anthelios UV Mune 400 Dermo-Pediatrics Hydrating Lotion FPS50+",
+      "img": "laroche-ninos",
+      "price": 18392,
+      "old": 22990,
+      "off": 20,
+      "stock": true,
+      "cats": [
+        "ninos"
+      ]
+    },
+    {
+      "id": "eucerin-ninos",
+      "brand": "Eucerin",
+      "name": "Protector Solar Para Niños Spray Sun Trigger 250ml",
+      "img": "eucerin-ninos",
+      "price": 16093,
+      "old": 22990,
+      "off": 30,
+      "stock": true,
+      "isNew": true,
+      "cats": [
+        "ninos"
+      ]
+    },
+    {
+      "id": "dermaluz",
+      "brand": "Dermaluz",
+      "name": "Protector facial toque seco FPS 50+ 50 ml",
+      "img": "dermaluz",
+      "price": 13290,
+      "off": 30,
+      "stock": true,
+      "cats": [
+        "rostro"
+      ]
+    }
+  ]
+}
