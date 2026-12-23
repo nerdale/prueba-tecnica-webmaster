@@ -206,3 +206,181 @@ section[id] {
 .badge {
     animation: pop .4s .8s cubic-bezier(.3, 1.6, .6, 1) backwards;
 }
+
+/* marcas */
+#marcas h2 {
+    color: #000;
+}
+
+.brands {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 16px;
+    margin-block: 24px;
+}
+
+.brand {
+    grid-column: span 2;
+    position: relative;
+    aspect-ratio: 389 / 171;
+    overflow: hidden;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #ffd292, #f8f0c6);
+}
+
+.brand-wide {
+    grid-column: span 3;
+    aspect-ratio: 592 / 171;
+}
+
+.brand-pink {
+    background: linear-gradient(90deg, #e9b7b0, #f0c593);
+}
+
+.brand-logo {
+    position: absolute;
+    left: 5.1%;
+    top: 20.5%;
+    width: 38.6%;
+    height: 55.5%;
+    background: #fff;
+    border-radius: 8px;
+    display: grid;
+    place-items: center;
+}
+
+.brand-wide .brand-logo {
+    left: 3.4%;
+    width: 25.3%;
+    height: 50%;
+}
+
+.brand-logo img {
+    position: absolute;
+    width: 70%;
+    height: 70%;
+    object-fit: contain;
+}
+
+.brand-logo img[alt="Bioderma"] {
+    clip-path: inset(0 2% 0 0);
+}
+
+.shot {
+    position: absolute;
+    overflow: hidden;
+}
+
+.shot img {
+    position: absolute;
+    max-width: none;
+}
+
+.toner {
+    left: 45.9%;
+    top: -24.6%;
+    width: 14.5%;
+    aspect-ratio: 247 / 665;
+}
+
+.toner img {
+    width: 232%;
+    left: -0.4%;
+    top: 0;
+}
+
+.crema {
+    left: 61.1%;
+    top: -28.1%;
+    width: 14.2%;
+    aspect-ratio: 243 / 653;
+}
+
+.crema img {
+    width: 227.2%;
+    left: 0;
+    top: -2.8%;
+}
+
+.esthe {
+    left: 34.6%;
+    top: 5.3%;
+    width: 50.3%;
+    aspect-ratio: 349 / 203;
+}
+
+.esthe img {
+    width: 100.3%;
+    left: -0.3%;
+    top: 0;
+}
+
+.gotas {
+    left: 47.8%;
+    top: -12.9%;
+    width: 49.4%;
+    aspect-ratio: 945 / 1200;
+}
+
+.gotas img {
+    width: 100%;
+    left: 0;
+    top: 0;
+}
+
+.sebium {
+    left: 55.8%;
+    top: -11.7%;
+    width: 18.5%;
+    aspect-ratio: 264 / 782;
+}
+
+.sebium img {
+    width: 325.4%;
+    left: -225%;
+    top: -16.6%;
+}
+
+.photo {
+    left: 75.8%;
+    top: 19.9%;
+    width: 14.1%;
+    aspect-ratio: 303 / 647;
+}
+
+.photo img {
+    width: 100%;
+    left: 0;
+    top: -0.2%;
+}
+
+.fluid {
+    left: 52.4%;
+    top: 9.4%;
+    width: 17.5%;
+    aspect-ratio: 303 / 623;
+}
+
+.fluid img {
+    width: 301%;
+    left: -94.4%;
+    top: -31.5%;
+}
+
+.lotion {
+    left: 71%;
+    top: 9.4%;
+    width: 20.1%;
+    aspect-ratio: 303 / 642;
+}
+
+.lotion img {
+    width: 211.2%;
+    left: -0.3%;
+    top: -30.8%;
+}
+
+.brands-button {
+    min-width: 300px;
+    font-size: 16px;
+}

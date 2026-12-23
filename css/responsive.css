@@ -234,3 +234,9 @@
         color: #b7bfbd;
     }
 }
+
+/* marcas */
+@media (max-width: 900px) {
+  .brands { grid-template-columns: 1fr; gap: 12px; }
+  .brand { grid-column: auto; }
+}
