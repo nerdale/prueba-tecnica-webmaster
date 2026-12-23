@@ -84,3 +84,125 @@
 section[id] {
     scroll-margin-top: 64px;
 }
+
+/* estilos hero */
+.hero-bg {
+    background: var(--cream);
+    padding-block: 24px 36px;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    position: relative;
+    min-height: 440px;
+    border-radius: 24px;
+    background: linear-gradient(110deg, var(--violet), #a9afe4 60%, #f3d9c4);
+    color: #fff;
+}
+
+.hero-text {
+    padding: 48px 0 32px 64px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.hero h1 {
+    color: #fff;
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.pill {
+    background: #ffc400;
+    color: var(--ink);
+    border-radius: 99px;
+    padding: 4px 14px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.hero-art {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 16px;
+    background: radial-gradient(circle at 50% 35%, #ffc933 0 30%, #ffd96666 31% 42%, transparent 43%);
+}
+
+.hero-art img {
+    height: 340px;
+    width: auto;
+    min-width: 0;
+    object-fit: contain;
+    filter: drop-shadow(0 12px 12px #0003);
+}
+
+.hero-art img:nth-child(2) {
+    height: 400px;
+    z-index: 1;
+    margin-inline: -20px;
+}
+
+.badge {
+    position: absolute;
+    right: 16px;
+    top: -16px;
+    width: 104px;
+    height: 104px;
+    border-radius: 50%;
+    background: #f4333d;
+    border: 4px solid #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    line-height: 1.1;
+    transform: rotate(12deg);
+    font-weight: 600;
+}
+
+.badge b {
+    font-size: 32px;
+}
+
+/* entrada del hero */
+.hero-text>*,
+.hero-art img {
+    animation: rise .6s ease-out backwards;
+}
+
+.hero-text> :nth-child(2) {
+    animation-delay: .08s;
+}
+
+.hero-text> :nth-child(3) {
+    animation-delay: .16s;
+}
+
+.hero-text> :nth-child(n+4) {
+    animation-delay: .24s;
+}
+
+.hero-art img:nth-child(2) {
+    animation-delay: .3s;
+}
+
+.hero-art img:nth-child(1) {
+    animation-delay: .4s;
+}
+
+.hero-art img:nth-child(3) {
+    animation-delay: .5s;
+}
+
+.badge {
+    animation: pop .4s .8s cubic-bezier(.3, 1.6, .6, 1) backwards;
+}

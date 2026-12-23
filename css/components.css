@@ -51,3 +51,7 @@
     cursor: not-allowed;
     filter: none;
 }
+
+/* animaciones de entrada */
+@keyframes rise { from { opacity: 0; translate: 0 20px; } }
+@keyframes pop { from { opacity: 0; scale: .4; } }
