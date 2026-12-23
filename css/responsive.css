@@ -283,3 +283,92 @@
         aspect-ratio: 634 / 312;
     }
 }
+
+/* quiz */
+@media (max-width: 900px) {
+    .quiz {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+}
+
+@media (max-width: 600px) {
+    .quiz-bg {
+        padding-block: 32px;
+    }
+
+    .quiz-intro {
+        gap: 8px;
+        text-align: center;
+    }
+
+    .quiz-intro ul {
+        display: none;
+    }
+
+    .card,
+    .card.done {
+        padding: 18px 14px;
+        min-height: 0;
+        scroll-margin-top: 68px;
+    }
+
+    .options {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .options button {
+        min-height: 60px;
+        padding: 10px 12px;
+    }
+
+    .step {
+        margin-bottom: 16px;
+    }
+
+    .quiz-nav {
+        padding-top: 16px;
+    }
+
+    .quiz-nav [data-next] {
+        flex: 1;
+        padding-inline: 12px;
+    }
+
+    .sheet {
+        padding: 18px 14px;
+    }
+
+    .reco {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* preguntas frecuentes */
+@media (max-width: 900px) {
+    .faq {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+}
+
+@media (max-width: 600px) {
+    .faq-bg {
+        padding-block: 32px;
+    }
+
+    .faq-intro img {
+        width: 110px;
+    }
+
+    .item {
+        margin-bottom: 10px;
+    }
+
+    .item button,
+    .item p {
+        padding-inline: 16px;
+    }
+}
