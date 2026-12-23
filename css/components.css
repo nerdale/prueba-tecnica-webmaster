@@ -246,6 +246,10 @@
     background: #b7bfbd;
 }
 
+.pager {
+  display: none;
+}
+
 /* quiz */
 .card {
     background: #fff;

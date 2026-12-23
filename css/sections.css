@@ -85,6 +85,10 @@ section[id] {
     scroll-margin-top: 64px;
 }
 
+.menu {
+  display: none;
+}
+
 /* estilos hero */
 .hero-bg {
     background: var(--cream);
