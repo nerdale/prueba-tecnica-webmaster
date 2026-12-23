@@ -3,9 +3,517 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Campaña Verano protegido Cruz Verde: protectores solares, after sun, test interactivo y ofertas exclusivas online."/>
+    <title>Verano protegido | Cruz Verde</title>
 </head>
-<body>
-    
-</body>
+<body id="top" data-campaign="verano_protegido_cruz_verde">
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+    <!-- Franja superior de beneficios -->
+    <div
+      class="promo-bar"
+      role="region"
+      aria-label="Beneficios de despacho"
+      data-analytics-section="promo_bar"
+    >
+      <div class="container promo-bar__inner">
+        <p class="promo-bar__text">
+          Entregamos en 2 horas si compras hasta las 17:00 horas · Envío gratis en
+          compras por sobre $45.000
+        </p>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header" data-analytics-section="header">
+      <div class="container site-header__inner">
+        <a
+          class="brand"
+          href="#top"
+          aria-label="Cruz Verde — Inicio campaña Verano protegido"
+          data-track-event="select_promotion"
+          data-promo-id="cv_header_logo"
+        >
+          <span class="brand__mark">Cruz Verde</span>
+        </a>
+
+        <nav class="nav" aria-label="Navegación principal">
+          <ul class="nav__list">
+            <li><a href="#productos">Productos más vendidos</a></li>
+            <li><a href="#marcas">Marcas</a></li>
+            <li><a href="#quiz">Encuentra tu protector</a></li>
+            <li><a href="#faq">Preguntas frecuentes</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            class="cart-pill"
+            type="button"
+            data-cart-toggle
+            aria-expanded="false"
+            aria-controls="cart-drawer"
+            aria-label="Abrir carrito de compras"
+          >
+            <span class="cart-pill__label">Carrito</span>
+            <span class="cart-pill__count" data-cart-count>0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="contenido-principal">
+      <!-- ZONA ABIERTA 1 (MAGENTA): Entrada del Hero -->
+      <section
+        class="hero"
+        aria-labelledby="hero-title"
+        data-zone="hero-entry"
+        data-analytics-section="hero"
+        data-promo-id="verano_protegido_2027"
+      >
+        <div class="container hero__inner">
+          <div class="hero__copy" data-motion="hero-item" data-motion-order="1">
+            <span class="eyebrow">Temporada de verano</span>
+            <h1 id="hero-title" class="hero__title">
+              Protégete del sol todo el verano
+            </h1>
+            <p class="hero__lead">
+              Hasta 30% de descuento en protectores solares, after sun y cuidado
+              de la piel.
+            </p>
+            <p class="hero__note">
+              Precios exclusivos online · Stock sujeto a disponibilidad.
+            </p>
+
+            <div class="hero__actions">
+              <a
+                class="btn btn--primary"
+                href="#productos"
+                data-track-event="select_promotion"
+                data-promo-name="hero_ver_productos"
+              >
+                Ver productos
+              </a>
+              <a
+                class="btn btn--ghost"
+                href="#quiz"
+                data-track-event="select_promotion"
+                data-promo-name="hero_quiz_protector"
+              >
+                Encuentra tu protector
+              </a>
+            </div>
+          </div>
+
+          <figure
+            class="hero__media"
+            data-motion="hero-item"
+            data-motion-order="2"
+          >
+            <img
+              src="./assets/img/hero/hero-verano.webp"
+              alt="Selección de protectores solares y after sun en campaña Verano protegido"
+              width="640"
+              height="480"
+              loading="eager"
+              decoding="async"
+            />
+            <figcaption class="sr-only">
+              Campaña de protección solar Cruz Verde.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ZONA ABIERTA 2 (MAGENTA): Catálogo, filtros y transición -->
+      <section
+        id="productos"
+        class="section catalog"
+        aria-labelledby="catalog-title"
+        data-analytics-section="catalog"
+      >
+        <div class="container">
+          <header class="section__head">
+            <h2 id="catalog-title" class="section__title">
+              Protección para cada necesidad
+            </h2>
+            <p class="section__subtitle">
+              Elige por zona del cuerpo o por tipo de uso. Precios exclusivos de
+              la tienda online.
+            </p>
+          </header>
+
+          <!-- Controles de filtro (poblados/sincronizados con conteos desde JS) -->
+          <div
+            class="filters"
+            role="tablist"
+            aria-label="Filtrar productos por categoría"
+            data-filter-bar
+          >
+            <button
+              class="chip is-active"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              data-filter="todos"
+            >
+              Todos <span class="chip__count" data-count="todos">12</span>
+            </button>
+            <button
+              class="chip"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-filter="rostro"
+            >
+              Rostro <span class="chip__count" data-count="rostro">5</span>
+            </button>
+            <button
+              class="chip"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-filter="cuerpo"
+            >
+              Cuerpo <span class="chip__count" data-count="cuerpo">3</span>
+            </button>
+            <button
+              class="chip"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-filter="ninos"
+            >
+              Niños <span class="chip__count" data-count="ninos">2</span>
+            </button>
+            <button
+              class="chip"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-filter="deportistas"
+            >
+              Deportistas
+              <span class="chip__count" data-count="deportistas">2</span>
+            </button>
+          </div>
+
+          <div
+            class="catalog__status sr-only"
+            role="status"
+            aria-live="polite"
+            data-catalog-status
+          ></div>
+
+          <!-- Grilla donde JS inyecta las 12 cards (y anima el cambio de filtro) -->
+          <div
+            class="product-grid"
+            role="tabpanel"
+            data-zone="filter-transition"
+            data-product-grid
+          >
+            <noscript>
+              <p class="noscript-note">
+                Activa JavaScript para filtrar el catálogo interactivo y usar el
+                test de recomendación.
+              </p>
+            </noscript>
+          </div>
+
+          <div class="catalog__footer">
+            <button
+              class="btn btn--outline"
+              type="button"
+              data-load-more
+              hidden
+            >
+              Ver más productos
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Marcas destacadas + Skin Analyzer -->
+      <section
+        id="marcas"
+        class="section brands"
+        aria-labelledby="brands-title"
+        data-analytics-section="brands"
+      >
+        <div class="container">
+          <header class="section__head section__head--row">
+            <div>
+              <h2 id="brands-title" class="section__title">
+                Nuestras marcas destacadas
+              </h2>
+              <p class="section__subtitle">
+                Dermocosmética y fotoprotección avalada.
+              </p>
+            </div>
+            <a class="link-inline" href="#productos">Ver todas las marcas</a>
+          </header>
+
+          <ul class="brands__list" data-brands-list>
+            <li class="brand-tile">
+              <button
+                class="brand-tile__btn"
+                type="button"
+                data-brand-filter="ISDIN"
+              >
+                ISDIN
+              </button>
+            </li>
+            <li class="brand-tile">
+              <button
+                class="brand-tile__btn"
+                type="button"
+                data-brand-filter="Eucerin"
+              >
+                Eucerin
+              </button>
+            </li>
+            <li class="brand-tile">
+              <button
+                class="brand-tile__btn"
+                type="button"
+                data-brand-filter="La Roche-Posay"
+              >
+                La Roche-Posay
+              </button>
+            </li>
+            <li class="brand-tile">
+              <button
+                class="brand-tile__btn"
+                type="button"
+                data-brand-filter="Bioderma"
+              >
+                Bioderma
+              </button>
+            </li>
+            <li class="brand-tile">
+              <button
+                class="brand-tile__btn"
+                type="button"
+                data-brand-filter="Nivea"
+              >
+                Nivea
+              </button>
+            </li>
+          </ul>
+
+          <aside class="skin-banner" aria-labelledby="skin-title">
+            <div class="skin-banner__copy">
+              <span class="eyebrow">Test de 1 minuto</span>
+              <h3 id="skin-title" class="skin-banner__title">
+                Encuentra la rutina perfecta para tu piel con Skin Analyzer
+              </h3>
+            </div>
+            <a class="btn btn--primary" href="#quiz" data-open-quiz>
+              Analizar mi piel
+            </a>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ZONA ABIERTA 3 (MAGENTA): Quiz paso a paso -->
+      <section
+        id="quiz"
+        class="section quiz"
+        aria-labelledby="quiz-title"
+        data-analytics-section="quiz"
+      >
+        <div class="container">
+          <div class="quiz__box" data-zone="quiz-step" data-quiz-root>
+            <div class="quiz__header">
+              <div
+                class="quiz__progress"
+                role="progressbar"
+                aria-label="Progreso del cuestionario"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                aria-valuenow="33"
+              >
+                <div class="quiz__progress-bar" data-quiz-progress></div>
+              </div>
+              <p class="quiz__step" data-quiz-step-label>Pregunta 1 de 3</p>
+            </div>
+
+            <div class="quiz__stage" data-quiz-stage aria-live="polite">
+              <h2 id="quiz-title" class="quiz__question" data-quiz-question>
+                ¿Cómo es tu piel?
+              </h2>
+              <p class="quiz__hint" data-quiz-hint>
+                Elige la opción que más se parezca a tu piel en un día normal.
+              </p>
+
+              <div
+                class="quiz__options"
+                role="radiogroup"
+                aria-labelledby="quiz-title"
+                data-quiz-options
+              ></div>
+
+              <!-- Contenedor de resultado al completar paso 3 -->
+              <div class="quiz__result" data-quiz-result hidden></div>
+            </div>
+
+            <div class="quiz__actions">
+              <button
+                class="btn btn--ghost"
+                type="button"
+                data-quiz-prev
+                disabled
+              >
+                &lt; Volver
+              </button>
+              <div class="quiz__actions-right">
+                <button
+                  class="btn btn--ghost"
+                  type="button"
+                  data-quiz-restart
+                  hidden
+                >
+                  Reiniciar
+                </button>
+                <button
+                  class="btn btn--primary"
+                  type="button"
+                  data-quiz-next
+                  disabled
+                >
+                  Siguiente -&gt;
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Preguntas frecuentes -->
+      <section
+        id="faq"
+        class="section faq"
+        aria-labelledby="faq-title"
+        data-analytics-section="faq"
+      >
+        <div class="container faq__inner">
+          <header class="section__head">
+            <h2 id="faq-title" class="section__title">
+              Preguntas frecuentes sobre protección solar
+            </h2>
+            <p class="section__subtitle">
+              ¿Tienes otra duda? Escríbenos y te ayudamos a elegir.
+            </p>
+          </header>
+
+          <div class="faq__list">
+            <details class="faq-item">
+              <summary class="faq-item__question">¿Qué FPS necesito?</summary>
+              <div class="faq-item__answer">
+                <p>
+                  Usa al menos FPS 30 todos los días. Si vas a estar al aire
+                  libre o tienes la piel clara, elige FPS 50 o más y revisa que
+                  indique protección UVA.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-item__question">
+                ¿Cada cuánto tengo que volver a aplicarlo?
+              </summary>
+              <div class="faq-item__answer">
+                <p>
+                  Reaplica cada 2 horas en exposición directa, o después de
+                  bañarte, sudar o secarte con toalla.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-item__question">
+                ¿Puedo usar el mismo protector en el rostro y el cuerpo?
+              </summary>
+              <div class="faq-item__answer">
+                <p>
+                  Es preferible usar fórmulas específicas para cada zona por
+                  textura, tolerancia y acabado cosmético.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-item__question">
+                ¿Desde qué edad pueden usar protector los niños?
+              </summary>
+              <div class="faq-item__answer">
+                <p>
+                  Consulta con pediatría en menores de 6 meses; para niños
+                  mayores, prioriza fórmulas pediátricas testeadas.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-item__question">
+                ¿Cómo aprovecho el descuento de la campaña?
+              </summary>
+              <div class="faq-item__answer">
+                <p>
+                  Los descuentos indicados aplican sobre los productos
+                  participantes en la tienda online según disponibilidad.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Drawer simple de carrito (soporte UI para prueba) -->
+    <aside
+      id="cart-drawer"
+      class="cart-drawer"
+      aria-labelledby="cart-title"
+      aria-hidden="true"
+      data-cart-drawer
+    >
+      <div class="cart-drawer__panel">
+        <div class="cart-drawer__header">
+          <h2 id="cart-title">Tu carrito</h2>
+          <button
+            class="icon-btn"
+            type="button"
+            data-cart-close
+            aria-label="Cerrar carrito"
+          >
+            ✕
+          </button>
+        </div>
+        <div class="cart-drawer__body" data-cart-items></div>
+        <div class="cart-drawer__footer">
+          <p class="cart-drawer__total">
+            Subtotal: <strong data-cart-subtotal>$0</strong>
+          </p>
+          <button class="btn btn--primary btn--block" type="button" data-checkout>
+            Simular compra
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Footer -->
+    <footer class="site-footer" data-analytics-section="footer">
+      <div class="container site-footer__inner">
+        <p class="site-footer__copy">
+          © 2025 Cruz Verde. Todos los derechos reservados. Ejercicio técnico
+          para postulación (no publicado).
+        </p>
+      </div>
+    </footer>
+
+    <!-- Entry point modular JS (paso 2) -->
+    <script type="module" src="./js/main.js"></script>
+  </body>
 </html>
+
