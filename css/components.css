@@ -247,7 +247,7 @@
 }
 
 .pager {
-  display: none;
+    display: none;
 }
 
 /* quiz */
@@ -510,4 +510,3 @@
     font-size: 14px;
     border-top: 1px solid #e3e9e7;
 }
-

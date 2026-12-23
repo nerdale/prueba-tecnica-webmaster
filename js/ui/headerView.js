@@ -35,7 +35,7 @@ export function initHeader() {
   function listenToLink(link) {
     link.addEventListener('click', closeMenu);
   }
-  
+
   bar.classList.add('js');
   function hasReachedSection(link) {
     // link.hash es el destino del enlace
